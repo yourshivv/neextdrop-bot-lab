@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-14 02:15",
+  "generated_utc": "2026-12-15 02:15",
   "demo": false,
   "bots": {
     "breakout4h": {
@@ -53,35 +53,35 @@
       "status": "active"
     },
     "pullback4h": {
-      "n": 37,
+      "n": 39,
       "min_trades": 50,
       "wins": 15,
-      "win_rate": 0.40540540540540543,
+      "win_rate": 0.38461538461538464,
       "avg_win": 0.36502252483725756,
-      "avg_loss": -0.09795158907465407,
-      "profit_factor": 2.476893754198783,
-      "total_pnl": 60.9529131,
+      "avg_loss": -0.09850161171560996,
+      "profit_factor": 2.2387636702174767,
+      "total_pnl": 56.56304747,
       "start_balance": 210.0,
-      "total_pct": 0.29025196714285717,
-      "mean_ret": 0.08974061926801279,
-      "ci_lo": 0.012144291856925504,
-      "ci_hi": 0.16733694667910007,
+      "total_pct": 0.2693478450952381,
+      "mean_ret": 0.07977690234318523,
+      "ci_lo": 0.004909790446769743,
+      "ci_hi": 0.15464401423960072,
       "r_coverage": 1.0,
-      "mean_r": 0.09971179918668088,
+      "mean_r": 0.08864100260353913,
       "max_dd": -0.13926356290476205,
-      "end_balance": 270.9529130999999,
+      "end_balance": 266.56304746999984,
       "max_loss_streak": 15,
-      "avg_hold_h": 95.95172782969219,
+      "avg_hold_h": 93.69918630388177,
       "best": 0.4085235080284294,
       "worst": -0.11958767794846159,
       "first_close": "2026-10-21T19:02:54.395000",
-      "last_close": "2026-12-13T07:40:05.288000",
+      "last_close": "2026-12-14T15:03:07.547000",
       "clusters": [],
       "verdict": [
         "early",
-        "Too early to judge (37 of 50 trades)"
+        "Too early to judge (39 of 50 trades)"
       ],
-      "open_trades": 10,
+      "open_trades": 8,
       "name": "Pullback 4h",
       "status": "active"
     }
