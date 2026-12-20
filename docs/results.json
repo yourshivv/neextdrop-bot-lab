@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-19 02:15",
+  "generated_utc": "2026-12-20 02:15",
   "demo": false,
   "bots": {
     "breakout4h": {
@@ -90,7 +90,7 @@
         "early",
         "Too early to judge (47 of 50 trades)"
       ],
-      "open_trades": 0,
+      "open_trades": 3,
       "name": "Pullback 4h",
       "status": "active"
     }
