@@ -1,54 +1,54 @@
 {
-  "generated_utc": "2026-12-27 02:15",
+  "generated_utc": "2026-12-28 02:15",
   "demo": false,
   "bots": {
     "breakout4h": {
-      "n": 38,
+      "n": 39,
       "min_trades": 50,
       "wins": 15,
-      "win_rate": 0.39473684210526316,
+      "win_rate": 0.38461538461538464,
       "avg_win": 0.4516715813221407,
-      "avg_loss": -0.1542720606189561,
-      "profit_factor": 1.6289850299934558,
-      "total_pnl": 43.874246299999996,
+      "avg_loss": -0.15645826510720784,
+      "profit_factor": 1.5297858957583885,
+      "total_pnl": 39.35103799,
       "start_balance": 210.0,
-      "total_pct": 0.20892498238095236,
-      "mean_ret": 0.08491621909463473,
-      "ci_lo": -0.01827849742983788,
-      "ci_hi": 0.18811093561910736,
+      "total_pct": 0.1873858951904762,
+      "mean_ret": 0.07743782967331081,
+      "ci_lo": -0.024182761351307758,
+      "ci_hi": 0.17905842069792938,
       "r_coverage": 1.0,
-      "mean_r": 0.09435135454959415,
+      "mean_r": 0.08604203297034535,
       "max_dd": -0.13354686742857125,
-      "end_balance": 253.87424630000007,
+      "end_balance": 249.35103799000007,
       "max_loss_streak": 11,
-      "avg_hold_h": 99.50064375916666,
+      "avg_hold_h": 99.09260744334757,
       "best": 0.7737174158204462,
       "worst": -0.22651223709942211,
       "first_close": "2026-10-21T22:07:49.707000",
-      "last_close": "2026-12-25T00:20:47.979000",
+      "last_close": "2026-12-27T23:35:19.029000",
       "clusters": [
         {
           "hour": "2026-11-15 09:00",
           "n": 9,
           "pnl": 76.64751877,
           "reason": "force_exit",
-          "rest_n": 29,
-          "rest_pnl": -32.77327247000001
+          "rest_n": 30,
+          "rest_pnl": -37.29648078
         },
         {
           "hour": "2026-10-22 05:00",
           "n": 9,
           "pnl": -21.07817666,
           "reason": "streak_guard",
-          "rest_n": 29,
-          "rest_pnl": 64.95242295999999
+          "rest_n": 30,
+          "rest_pnl": 60.429214650000006
         }
       ],
       "verdict": [
         "early",
-        "Too early to judge (38 of 50 trades)"
+        "Too early to judge (39 of 50 trades)"
       ],
-      "open_trades": 2,
+      "open_trades": 10,
       "name": "Breakout 4h",
       "status": "active"
     },
