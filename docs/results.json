@@ -1,104 +1,104 @@
 {
-  "generated_utc": "2026-12-29 02:15",
+  "generated_utc": "2026-12-30 02:15",
   "demo": false,
   "bots": {
     "breakout4h": {
-      "n": 40,
+      "n": 41,
       "min_trades": 50,
       "wins": 15,
-      "win_rate": 0.375,
+      "win_rate": 0.36585365853658536,
       "avg_win": 0.4516715813221407,
-      "avg_loss": -0.1583164768975164,
-      "profit_factor": 1.446698990084236,
-      "total_pnl": 35.08514254,
+      "avg_loss": -0.160058720289305,
+      "profit_factor": 1.382996835826616,
+      "total_pnl": 31.467370419999998,
       "start_balance": 210.0,
-      "total_pct": 0.16707210733333333,
-      "mean_ret": 0.070429044934855,
-      "ci_lo": -0.029605446857842152,
-      "ci_hi": 0.17046353672755216,
+      "total_pct": 0.14984462104761903,
+      "mean_ret": 0.06374504859293123,
+      "ci_lo": -0.034730640464022605,
+      "ci_hi": 0.16222073764988507,
       "r_coverage": 1.0,
-      "mean_r": 0.0782544943720611,
+      "mean_r": 0.07082783176992358,
       "max_dd": -0.13354686742857125,
-      "end_balance": 245.08514254000008,
+      "end_balance": 241.46737042000007,
       "max_loss_streak": 11,
-      "avg_hold_h": 97.18198803718056,
+      "avg_hold_h": 95.67539313989161,
       "best": 0.7737174158204462,
       "worst": -0.22651223709942211,
       "first_close": "2026-10-21T22:07:49.707000",
-      "last_close": "2026-12-28T22:40:22.956000",
+      "last_close": "2026-12-29T11:25:02.046000",
       "clusters": [
         {
           "hour": "2026-11-15 09:00",
           "n": 9,
           "pnl": 76.64751877,
           "reason": "force_exit",
-          "rest_n": 31,
-          "rest_pnl": -41.562376230000005
+          "rest_n": 32,
+          "rest_pnl": -45.18014835000001
         },
         {
           "hour": "2026-10-22 05:00",
           "n": 9,
           "pnl": -21.07817666,
           "reason": "streak_guard",
-          "rest_n": 31,
-          "rest_pnl": 56.163319200000004
+          "rest_n": 32,
+          "rest_pnl": 52.54554708
         }
       ],
       "verdict": [
         "early",
-        "Too early to judge (40 of 50 trades)"
+        "Too early to judge (41 of 50 trades)"
       ],
       "open_trades": 10,
       "name": "Breakout 4h",
       "status": "active"
     },
     "pullback4h": {
-      "n": 73,
+      "n": 75,
       "min_trades": 50,
       "wins": 27,
-      "win_rate": 0.3698630136986301,
+      "win_rate": 0.36,
       "avg_win": 0.26548900104564416,
-      "avg_loss": -0.08673473079651133,
-      "profit_factor": 1.7423045572474134,
-      "total_pnl": 58.400632970000004,
+      "avg_loss": -0.08766081655481117,
+      "profit_factor": 1.6469428026174895,
+      "total_pnl": 53.845184440000004,
       "start_balance": 210.0,
-      "total_pct": 0.27809825223809526,
-      "mean_ret": 0.04353980015880645,
-      "ci_lo": -0.0015439006657752552,
-      "ci_hi": 0.08862350098338816,
+      "total_pct": 0.25640564019047624,
+      "mean_ret": 0.03947311778135274,
+      "ci_lo": -0.004756761387500676,
+      "ci_hi": 0.08370299695020617,
       "r_coverage": 1.0,
-      "mean_r": 0.048377555732007166,
+      "mean_r": 0.0438590197570586,
       "max_dd": -0.13926356290476205,
-      "end_balance": 268.40063296999995,
+      "end_balance": 263.84518443999997,
       "max_loss_streak": 15,
-      "avg_hold_h": 78.5507431148516,
+      "avg_hold_h": 78.0811778508074,
       "best": 0.4085235080284294,
       "worst": -0.11958767794846159,
       "first_close": "2026-10-21T19:02:54.395000",
-      "last_close": "2026-12-28T23:45:11.024000",
+      "last_close": "2026-12-30T00:11:04.542000",
       "clusters": [
         {
           "hour": "2026-12-17 01:00",
           "n": 8,
           "pnl": 16.68778884,
           "reason": "force_exit",
-          "rest_n": 65,
-          "rest_pnl": 41.71284413000001
+          "rest_n": 67,
+          "rest_pnl": 37.1573956
         },
         {
           "hour": "2026-12-20 13:00",
           "n": 5,
           "pnl": -4.05277027,
           "reason": "force_exit",
-          "rest_n": 68,
-          "rest_pnl": 62.45340324
+          "rest_n": 70,
+          "rest_pnl": 57.89795471000001
         }
       ],
       "verdict": [
         "mixed",
         "Inconclusive: cannot separate skill from luck yet"
       ],
-      "open_trades": 10,
+      "open_trades": 9,
       "name": "Pullback 4h",
       "status": "active"
     }
